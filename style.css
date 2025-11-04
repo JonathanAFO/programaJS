@@ -1,0 +1,47 @@
+body{
+    font: arial white;
+    font-size: 20px;
+}
+
+.formu {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    padding-top: 0;
+    size: 800px;
+    
+}
+
+label {
+
+    padding: 5%;
+
+}
+
+.fundo {
+    background: #000000;
+    background: linear-gradient(90deg, rgb(151, 151, 151) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    padding: 50px;
+    border-radius: 5%;
+}
+
+button {
+    padding: 3%;
+    border-radius: 5%;
+    border: none;
+}
+
+.cadastrar{
+    background-color: rgb(228, 228, 112);
+}
+
+.entrar {
+    background-color: rgb(36, 209, 102);
+    padding-right: 7%;
+    padding-left: 7%;
+}
+
+input {
+    border-radius: 5%;
+    border: none;
+}
